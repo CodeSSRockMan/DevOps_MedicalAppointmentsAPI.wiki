@@ -137,16 +137,7 @@ SSH restricted by inventory | 🔒 configurable
 
 
 <hr>
-<h2 id="summary" class="atx">Summary</h2>
-<p>This Ansible workflow cleanly automates the full lifecycle of deployment:</p>
-<ul>
-<li>Provisioning (packages, services)</li>
-<li>Secret retrieval</li>
-<li>Application deployment</li>
-<li>Dockerization</li>
-<li>Database setup</li>
-</ul>
-<p>It adheres to good security practices, leverages modular task separation, and is easily extendable.</p>
+
 <hr>
 <!--EndFragment-->
 </body>
