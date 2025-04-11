@@ -47,7 +47,7 @@
 </blockquote>
 <hr>
 <h2 id="stages-explained" class="atx">Stages Explained</h2>
-<h3 id="🧹-cleanup-before-checkout" class="atx">🧹 <code>Cleanup Before Checkout</code></h3>
+<h3 id="-cleanup-before-checkout" class="atx">🧹 <code>Cleanup Before Checkout</code></h3>
 <pre><code class="fenced-code-block language-groovy">deleteDir()</code></pre>
 <ul>
 <li>Cleans up the workspace to ensure a fresh start before pulling any code.</li>
