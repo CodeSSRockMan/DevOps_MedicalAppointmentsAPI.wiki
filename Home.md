@@ -18,6 +18,4 @@ Welcome to the documentation for the **Medical Appointment Scheduling API** proj
 2. [[Secure-Parameters-with-SSM]]
 3. [[Infrastructure-CICD-Pipeline]]
 4. [[Terraform-AWS-Infrastructure]]
-5. [[Flask-API-Schedule-Manager]]
-6. [[Frontend-Landing-Page]]
-7. [[Project-Structure-and-Good-Practices]]
+5. [[Project-Structure-and-Good-Practices]]
