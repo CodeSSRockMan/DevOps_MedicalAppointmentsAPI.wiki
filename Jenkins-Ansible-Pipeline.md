@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><h1 id="jenkins-ansible-pipeline---detailed-explanation" class="atx">Jenkins Ansible Pipeline - Detailed Explanation</h1>
+<!--StartFragment--><h1 id="jenkins-ansible-pipeline---detailed-explanation" class="atx">Jenkins Ansible Pipeline</h1>
 <p>This document explains how the Jenkins pipeline automates the <strong>deployment of an application via Ansible</strong>, securely injecting credentials, accessing AWS Systems Manager parameters, and provisioning a Flask app inside a Docker container on an EC2 instance.</p>
 <hr>
 <h2 id="pipeline-structure" class="atx">Pipeline Structure</h2>
