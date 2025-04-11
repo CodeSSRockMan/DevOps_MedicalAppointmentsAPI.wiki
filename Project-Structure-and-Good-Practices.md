@@ -85,11 +85,10 @@ scripts/ | Utility scripts if needed (e.g., graph generation, backups).
 <hr>
 <h2 id="tips-for-future-improvements" class="atx">Tips for Future Improvements</h2>
 <ul>
-<li>🧪 Add testing stages (e.g., unit tests or post-deploy API checks)</li>
-<li>🔐 Rotate credentials using AWS Secrets Manager</li>
-<li>📈 Integrate monitoring with CloudWatch or Prometheus</li>
-<li>📦 Use version pinning for Ansible roles and Terraform providers</li>
-<li>🛡️ Enable MFA and logging for all IAM usage</li>
+<li> Add testing stages (e.g., unit tests or post-deploy API checks)</li>
+<li> Rotate credentials using AWS Secrets Manager</li>
+<li> Integrate monitoring with CloudWatch or Prometheus</li>
+<li> Use version pinning for Ansible roles and Terraform providers</li>
 </ul>
 <hr>
 <hr>
