@@ -5,12 +5,16 @@
 <hr>
 <h2 id="project-structure" class="atx">Project Structure</h2>
 <pre><code class="fenced-code-block">project-root/
+<pre><code>
+project-root/
 ├── ansible/
 │   ├── files/
 │   ├── inventory/
 │   ├── tasks/
-│   ├── playbook.yml
-│   └── install_jenkins_docker.yml
+│   │   ├── deploy_app.yml
+│   │   ├── fetch_ssm_params.yml
+│   │   └── setup_packages.yml
+│   └── playbook.yml
 ├── terraform/
 │   ├── main.tf
 │   ├── provider.tf
@@ -20,10 +24,25 @@
 │   ├── terraform.tfstate
 │   ├── terraform.tfvars
 │   └── modules/
+│       ├── budget/
+│       │   ├── main.tf
+│       │   ├── output.tf
+│       │   └── variables.tf
 │       ├── ec2/
+│       │   ├── data.tf
+│       │   ├── iam.tf
+│       │   ├── main.tf
+│       │   ├── outputs.tf
+│       │   └── variables.tf
 │       ├── rds/
-│       ├── vpc/
-│       └── budget/
+│       │   ├── data.tf
+│       │   ├── main.tf
+│       │   ├── outputs.tf
+│       │   └── variables.tf
+│       └── vpc/
+│           ├── main.tf
+│           ├── outputs.tf
+│           └── variables.tf
 ├── jenkins/
 │   ├── Jenkinsfile.infra
 │   ├── Jenkinsfile.deploy
@@ -39,7 +58,8 @@
 ├── files/
 ├── docs/
 ├── scripts/
-└── README.md</code></pre>
+└── README.md
+</code></pre></code></pre>
 <hr>
 <h2 id="separation-of-concerns" class="atx">Separation of Concerns</h2>
 
