@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><h1 id="jenkins-terraform-pipeline---detailed-explanation" class="atx">Jenkins Terraform Pipeline - Detailed Explanation</h1>
+<!--StartFragment--><h1 id="jenkins-terraform-pipeline---detailed-explanation" class="atx">Jenkins Terraform Pipeline</h1>
 <p>This document provides an in-depth explanation of a Jenkins pipeline that automates the Terraform workflow, from initialization to apply. It also highlights <strong>how AWS credentials and Terraform Cloud tokens are securely integrated</strong> into the pipeline.</p>
 <hr>
 <h2 id="pipeline-structure-overview" class="atx">Pipeline Structure Overview</h2>
