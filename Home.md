@@ -1,19 +1,18 @@
-
 # DevOps Medical Appointment API Wiki
 
-Bienvenido a la documentación del proyecto **Medical Appointment Scheduling API**. Este wiki incluye:
+Welcome to the documentation for the **Medical Appointment Scheduling API** project. This wiki includes:
 
-- Configuración segura de credenciales AWS
-- Uso de AWS SSM para parámetros sensibles
-- Pipeline CI/CD con Jenkins y Terraform
-- Infraestructura en AWS (inspirada en un curso de YouTube)
-- Backend Flask RESTful API
-- Frontend visual
-- Buenas prácticas de estructura y seguridad
+- Secure setup of AWS credentials
+- Using AWS SSM for sensitive parameters
+- CI/CD pipeline with Jenkins and Terraform
+- AWS infrastructure (inspired by a YouTube course)
+- Flask RESTful API backend
+- Visual frontend interface
+- Best practices in structure and security
 
 ---
 
-## Índice
+## Table of Contents
 
 1. [[IAM-Credentials-Setup]]
 2. [[Secure-Parameters-with-SSM]]
