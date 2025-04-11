@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><h1 id="ansible-deployment---complete-technical-documentation" class="atx">Ansible Deployment - Complete Technical Documentation</h1>
+<!--StartFragment--><h1 id="ansible-deployment---complete-technical-documentation" class="atx">Ansible Deployment</h1>
 <p>This document outlines the full configuration and logic of the Ansible automation process for deploying a Flask application on an EC2 instance using Docker. It includes secrets management via AWS SSM and database initialization via SQL script.</p>
 <hr>
 <h2 id="directory-structure" class="atx">Directory Structure</h2>
