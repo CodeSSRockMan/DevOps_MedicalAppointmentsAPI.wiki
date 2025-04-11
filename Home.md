@@ -4,10 +4,8 @@ Welcome to the documentation for the **Medical Appointment Scheduling API** proj
 
 - Secure setup of AWS credentials
 - Using AWS SSM for sensitive parameters
-- CI/CD pipeline with Jenkins and Terraform
-- AWS infrastructure (inspired by a YouTube course)
-- Flask RESTful API backend
-- Visual frontend interface
+- CI/CD pipeline with Jenkins, Terraform & Ansible
+- AWS infrastructure 
 - Best practices in structure and security
 
 ---
