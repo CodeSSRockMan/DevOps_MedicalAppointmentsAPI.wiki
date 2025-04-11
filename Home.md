@@ -18,4 +18,5 @@ Welcome to the documentation for the **Medical Appointment Scheduling API** proj
 2. [[Secure-Parameters-with-SSM]]
 3. [[Infrastructure-CICD-Pipeline]]
 4. [[Terraform-AWS-Infrastructure]]
-5. [[Project-Structure-and-Good-Practices]]
+5. [[Secure-Parameters-with-SSM]]
+6. [[Project-Structure-and-Good-Practices]]
