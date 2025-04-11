@@ -27,6 +27,15 @@
 ├── jenkins/
 │   ├── Jenkinsfile.infra
 │   ├── Jenkinsfile.deploy
+├── app.py
+├── config.py
+├── models.py
+├── routes.py
+├── landing.py
+├── templates/
+│   └── index.html
+├── requirements.txt
+├── Dockerfile
 ├── files/
 ├── docs/
 ├── scripts/
